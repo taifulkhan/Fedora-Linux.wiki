@@ -18,7 +18,7 @@ Below are the short description of the 8 different segment of the manual page
 
 **2. System calls :** Programming functions used within an application to make calls to the kernel.  This is useful for programmers. 
 
-**3. C Library functions : ** Programming functions that provide  interfaces to specific programming libraries  Such as those for certain graphical interfaces or other libraries that operate in userspace.Useful for Programmers 
+**3. C Library functions :** Programming functions that provide  interfaces to specific programming libraries  Such as those for certain graphical interfaces or other libraries that operate in userspace.Useful for Programmers 
 
 **4. Devices and special files  : **File system nodes that represent hardware devices  such as terminals or CD drives or software devices Such as random number generator.This is useful for system administrator. 
 
