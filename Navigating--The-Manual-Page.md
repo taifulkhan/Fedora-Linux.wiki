@@ -16,7 +16,7 @@ Below are the short description of the 8 different segment of the manual page
 **1. Regular user commands  :** Commands that can be run from  The shell by a regular user ( typically no  Administrative privilege is needed ). This is useful for regular user
 
 
-**2. System calls : **Programming functions used within an application to make calls to the kernel.  This is useful for programmers. 
+**2. System calls :** Programming functions used within an application to make calls to the kernel.  This is useful for programmers. 
 
 **3. C Library functions : ** Programming functions that provide  interfaces to specific programming libraries  Such as those for certain graphical interfaces or other libraries that operate in userspace.Useful for Programmers 
 
