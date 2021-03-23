@@ -7,7 +7,7 @@ So you need to master the manual pages.
 
 ## Manual page is divided into 8 different segments.
 
-Example : man passwd will bring  the summery section of all man page for passwd command.
+Example : `man passwd` will bring  the summery section of all man page for passwd command.
 
 
 Below are the short description of the 8 different segment of the manual page 
