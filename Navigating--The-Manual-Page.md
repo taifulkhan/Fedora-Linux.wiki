@@ -29,7 +29,7 @@ Below are the short description of the 8 different segment of the manual page
 
 **7. Miscellaneous  : **Overviews of topics such as protocols , file systems  Character set standards and so on. 
 
-**8. System administration tools and daemons  : **Commands that require root or other administrative  privileges to use.  This is useful for system administrator 
+**8. System administration tools and daemons  :** Commands that require root or other administrative  privileges to use.  This is useful for system administrator 
 
 
 
