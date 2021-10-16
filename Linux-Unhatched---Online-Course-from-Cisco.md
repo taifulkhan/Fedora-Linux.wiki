@@ -39,7 +39,7 @@ ACTION :
 + means  Add the permission if necessary, = means Specify the exact permission , - means Remove the permission, if necessary 
 PERMISSIONS : 
 
-#r = read, w = write, x = execute 
+r = read, w = write, x = execute 
 
 Changing File Ownership
 
