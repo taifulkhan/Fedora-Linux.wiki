@@ -5,7 +5,7 @@ One of the first steps to become an expert Linux user is to learn the commands. 
 
 Unfortunately, there is a lack of well-organized resources online where you can find all the useful commands you need as a beginner. When I searched for useful commands online, I found that most of them are not properly categorized so that a user can learn gradually from the beginning. 
  
-Hence I decided to make a list of Linux commands in a way so that you can easily go through and learn them quickly. However, keep in mind that the main purpose of this list is to give you a general idea of how some of the basic Linux commands works and most importantly where can you find a command to solve a problem by yourself. By the time you practice all of the commands described here, you will have a pretty good idea of how commands work in Linux.
+Hence I decided to make a list of Linux commands in a way so that you can easily go through and learn them quickly. However, keep in mind that the main purpose of this document is to give you a general idea of how some of the basic Linux commands works and most importantly where can you find a command to solve a problem by yourself. By the time you practice all of the commands described here, you will have a pretty good idea of how commands work in Linux.
 
 Where did I found all these commands? Whenever I read a book or completed an online course I collected these commands, tested on my PC, and then documented them here. The purpose of the document is next time I need any help related to Linux I can quickly come here and search the pages rather than reading the book or taking the online course again. This will surely save hours of valuable time.  
 
