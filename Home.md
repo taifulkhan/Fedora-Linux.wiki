@@ -9,7 +9,7 @@ Hence I decided to make a list of Linux commands in 5 different category so that
 
 ## Important Note 
 
-All the commands presented here are tested in Fedora 32, a Linux distribution developed by the community-supported Fedora Project. You might ask why did I choose Fedora over other distribution? Well,  the reason is simply because I am using Fedora as my Linux distribution since I am a graduate student. However you can choose any distribution of your choice. Almost 80% of the command will work just fine in any other distribution. For other 20% you have to take help from online to find the alternate commands. 
+All the commands presented here are tested in Fedora 34, a Linux distribution developed by the community-supported Fedora Project. You might ask why did I choose Fedora over other distribution? Well,  the reason is simply because I am using Fedora as my Linux distribution since I am a graduate student. However you can choose any distribution of your choice. Almost 80% of the command will work just fine in any other distribution. For other 20% you have to take help from online to find the alternate commands. 
 
 
 
