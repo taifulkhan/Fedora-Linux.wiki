@@ -53,21 +53,29 @@ View the content of a file
 `cat [OPTIONS] [FILE]`
 
 Example:
-`cat animals.txt` //will show the content of the file animals.txt  	
+
+`cat animals.txt` //will show the content of the file animals.txt
+ 	
 `head alpha.txt`   //will show a few lines of the file alpha.txt 
+
 `tail alpha.txt`  //will show a few lines of the file alpha.txt
+
 
 Copying a file
 `cp /etc/passwd .`  //will copy the file passwd to the current directory 
 
 Move file from one location to another
+
 Example : 
+
 mv people.csv Work # this will move the people.csv file to Work directory  
 
-#Deleting a file
-#Example : 
-rm linux.txt #will delete the file linux.txt 
-rm –r Work #will delete the directory Work 
+Deleting a file
+
+Example : 
+
+`rm linux.txt`  will delete the file linux.txt 
+`rm –r Work`    will delete the directory Work 
 
 Filtering input
 
