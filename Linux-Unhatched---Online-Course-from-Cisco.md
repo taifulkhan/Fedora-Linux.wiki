@@ -100,11 +100,11 @@ Filtering input
 
 
 
-ps //List the process running in the current terminal  
+`ps` //List the process running in the current terminal  
 
-ps -e //List the every process running in the system  
+`ps -e` //List the every process running in the system  
 
-passwd //Change the password for a user  
+`passwd` //Change the password for a user  
 
 The root user can change the password of any user. If the root user wants to change the password for sysadmin, they would execute the following command: 
 
@@ -114,11 +114,11 @@ the > character is used to redirect the STDOUT of the cat food.txt command  to a
 cat food.txt > newfile1.txt
 
 
-echo "I like food." > newfile1.txt // this will overwrite the newfile1.txt with I like food. 
+`echo "I like food." > newfile1.txt` // this will overwrite the newfile1.txt with I like food. 
 
 
 
-echo "This food is good." >> newfile1.txt //this will add a new line "This food is good." in the file newfile1.txt
+`echo "This food is good." >> newfile1.txt`  //this will add a new line "This food is good." in the file newfile1.txt
 
 
 
