@@ -72,19 +72,31 @@ rm –r Work #will delete the directory Work
 Filtering input
 
 `grep sysadmin passwd`        //return information about a specific user sysadmin from the passwd file 
+
 `grep ‘root’ passwd`          //return the lines where it finds the word ‘root’ in passwd file 
+
 `grep ‘^root’  /etc/passwd`   //return the lines which starts with root in the /etc/passwd file 
+
 `grep 'r$' alpha-first.txt`   // find the lines that end with an r in the alpha-first.txt file, use the pattern r$
+
 `grep 'r..f' red.txt`         // find any line that contained the letter r followed by exactly two characters (which can be any character 
                                except a newline) and then the letter f:
+
 `grep ‘....’ Red.txt`         // return words which has 4 character from the file red.txt
+
 `grep ‘r..t’ /etc/passwd`     //return the lines which has words stating with r and ending with t grep ‘[0-9]’ To find all the lines in the 
                                profile.txt which have a number in them, use the pattern [0123456789] or [0-9]:
+
 `grep '[0-9]' profile.txt`    //return  lines  in the profile.txt file which has number in it 
+
 `grep '^[0-9]' profile.txt`   //return lines which contain non-numbers
+
 `grep '[.]' profile.txt`      //return  only lines which contain the . character are matched 
+
 'grep 're*d' red.txt'        //return zero or more occurrences of the letter e in the file red.txt 
+
 'grep 'r[oe]*d' red.txt'      //return zero or more occurrences of the letter o or e in the file red.txt 
+
 
 
 
