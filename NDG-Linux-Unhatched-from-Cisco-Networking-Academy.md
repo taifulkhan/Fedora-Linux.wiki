@@ -1,0 +1,1 @@
+In This page, I will document the commands learned from the [OS and IT Courses pages](https://www.netacad.com/courses/os-it) of Cisco Networking Academy. 
