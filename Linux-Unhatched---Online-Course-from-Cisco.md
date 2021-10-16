@@ -1,4 +1,4 @@
-#  Basic Command Line Skills 
+## Basic Command Line Skills 
 
 `whoami` // will show the name of the current user 
 
