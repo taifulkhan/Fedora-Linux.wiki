@@ -243,6 +243,50 @@ The first argument creates an archive called alpha_files.tar. The wildcard optio
 
 
 
+## Ownership and permission
+
+`id`  // By viewing the output of this command, you can see the user's identity information expressed both as a number and as a name.
+
+`ls -la`  // The ownership of all files and sub directories within the current directory can be listed using the ls -la command.
+
+`newgrp` opens a new shell
+
+`newgrp research`  // if the user was planning on having a file owned by the group research, but that wasn't the user's primary group, then 
+                    the user could use the newgrp command
+
+`chgrp research sample`  // This will change the group of the file "sample" to research 
+
+`chgrp -R developement tes_dir`  // change the group of a folder 
+
+`chown user /path/to/file` // Change the ownership of a file. you have to a root user to do this 
+
+`chown mitu:research testfile ` // This will change the test file ownership to user "mitu" and group "research". you have to be a root user 
+                                  to do this 
+
+Special Directories and Permissions 
+Every file on a partition has a unique identification number called an inode number. The ls -i command displays the inode number of a file.
+
+`ls -i /etc/passwd`  // This will show the inode number of the file passwd 
+
+For each file, there is also an entry that is stored in a directory's data area (data block) that includes an association between an inode number and a file name 
+
+When you attempt to access the /etc/passwd file, the system uses this table to translate the file name into an inode number. It then retrieves the file data by looking at the information in the inode table for the file. 
+
+Hard links are two file names that point to the same inode. For example, consider the following directory entries: 
+
+To create hard links, the ln command is used with two arguments. The first argument is an existing file name to link to, 
+called a target, and the second argument is the new file name to link to the target. 
+
+
+`ln target link_name`  Here target is a file that was already created and link_name will be created during the execution of this command 
+
+
+A symbolic link, also called a soft link, is simply a file that points to another file. There are several symbolic links already on the system,including several in the /etc directory:
+
+`ln -s target link_name`  // To create a symbolic link, use the -s option with the ln command: 
+
+ 
+
 
 
 
