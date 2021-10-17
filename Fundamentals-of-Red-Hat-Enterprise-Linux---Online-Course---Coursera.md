@@ -1,4 +1,4 @@
-## Red hat Fundamental Commands 
+## Red Hat Fundamental Commands 
 
 `usermod [options]`  // Takes argument and change the user account 
 
