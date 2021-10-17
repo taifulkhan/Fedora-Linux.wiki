@@ -175,20 +175,6 @@ read = 4 , write = 2, execute = 1
 
 ## summery of yum commands
 
-Command 					         Task 
-
-`yum list [NAME-PATTERN]`                               List installed and available package name 
-`yum group list `					List installed and available groups 
-`yum search KEYWORD`				        Search for a package by keyword 
-`yum info PACKAGENAME`				        Show details of a package 
-`yum install PACKAGENAME`			        install package 
-`yum group install GROUPNAME`			        install package group 
-`yum update `					        Update all packages 
-`yum remove PACKAGENAME` 				Remove a package 
-`yum history `					        Display transaction history 
-
-
-
 
 <table>
   <tr>
@@ -204,20 +190,28 @@ Command 					         Task
     <td>List installed and available groups</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
+    <td>`yum search KEYWORD`</td>
+    <td>Search for a package by keyword</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
+    <td>`yum info PACKAGENAME`</td>
+    <td> Show details of a package</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
+    <td>`yum install PACKAGENAME`</td>
+    <td> install package</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
+    <td>`yum group install GROUPNAME`</td>
+    <td>install package group</td>
+  </tr>
+  <tr>
+    <td>`yum update`</td>
+    <td>Remove a package</td>
+  </tr>
+  <tr>
+    <td>`yum history`</td>
+    <td>Display transaction history</td>
   </tr>
 </table>
 
