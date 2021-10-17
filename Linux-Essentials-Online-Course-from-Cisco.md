@@ -408,6 +408,23 @@ ZZ	Will save and close. Notice that no colon : is used in this case.
 
 
 
+`ifconfig`  // Display network configuration information 
+
+`ip addr show`  // Display network configuration information  
+
+`route`  // view a table that describes where network packages are sent
+
+
+`ping -c 4 google.com`  // used to determine if another machine is reachable
+
+`netstat -i`  // display statistics regarding network traffic 
+
+`netstat -r`  // Display routing information, use the -r option: 
+
+`netstat -tln`  // List of all currently open ports 
+
+
+
 
 
 
