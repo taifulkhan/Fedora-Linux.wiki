@@ -361,6 +361,54 @@ ZZ	Will save and close. Notice that no colon : is used in this case.
 
 
 
+## Understanding The Hardware 
+
+`arch`  which family the CPU of the current system belongs to
+
+`lscpu`  // For more information concerning the CPU, 
+
+`free -m`  // To view the amount of RAM in your system, including the swap space
+
+`free -g`  // This will show the total RAM in GB 
+
+`lspci`  // To view all of the devices connected by the PCI bus 
+
+`lsusb` // To display the devices connected to the system via USB, 
+
+`ls /dev/sd*`  // This shows how many IDE hard drive this PC has and the number of partition they have 
+
+`fdisk -l /dev/sda`   // This will show the details of the hard drive sda
+
+`head -n 20 /proc/cpuinfo `  // Use the head command with the -n option to list the first 20 lines of the cpuinfo file:
+
+`lsmod`   // For hardware to function, the Linux kernel usually loads a driver or module. Use the lsmod command to view the currently loaded 
+           modules:
+
+`cpuinfo`  // This will show the cpuinfo 
+
+`cfdisk`  // This will check the hard disk MBR partition 
+
+
+`ps -u leon` // This will check the processes of user leon 
+
+`ps -u root`  // This will view the processes of the user root 
+
+`top`  // This will show the processes in real time 
+
+`uptime`  // How busy the system is 
+
+`free`  // Shows how the memory is used 
+
+`file fileName`  // By using the file command, users can check the file content type before they view it to make sure that it is safe to 
+                   view. 
+
+`rpm -ql packagename`  // This will list the locations of the files that belong to the application package name 
+
+`jobs`  // To see which commands are running in the current terminal
+
+
+
+
 
 
 
