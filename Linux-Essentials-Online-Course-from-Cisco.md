@@ -169,6 +169,83 @@ a comment of "Taiful Khan", and an account name of taiful
 `useradd -D`  // this file defines what the useadd command will do , it can be modified from the location /etc/default/useradd
 
 
+## Navigate Files and Directories 
+
+
+`pwd`  // print the current working directory 
+
+`echo $HOME`  // view the location of the home directory 
+
+`cd / ` // this will change the current directory to root 
+
+`cd`   // this will change the current directory to the home directory 
+
+`ls -l /etc/hosts` // this gives more information about the file hosts 
+
+`ls -R /etc/udev`  // see the contents of the directories and sub-directories 
+
+`ls -d /etc/[abcd]*`  // display all of the files in the /etc directory that begin with the letters a, b, c or d:
+
+
+`echo /etc/t*`  // display all of the files in the /etc directory that begin with the letter t:
+
+
+`echo /etc/* .d`  // matches any filename in the /etc directory that ends with .d:
+
+`echo /etc/r* .conf`  // all of the files in the /etc directory that begin with the letter r and end with .conf are displayed: 
+
+`echo /etc/t???????`  // display all of the files in the /etc directory that begin with the letter t and have exactly 7 characters after the 
+                        t character: 
+
+`echo /etc/*.???`  // look for files with three-letter extensions by using the /etc/*.??? pattern: 
+
+`echo /etc/[gu]*`  // matches any file that begins with either a g or u character and contains zero or more additional characters:
+
+`echo /etc/[a-d]*`   // matches all files that begin with any letter between and including a and d:
+
+`echo /etc/*[0-9]*`  // displays any file that contains at least one number
+
+`echo /etc/[!a-t]*`  // matches any file that does not begin with a or t 
+
+`cp [cource] [destination]`  // copy a file 
+
+`mv [source] [destination]`  // move a file 
+
+`rm [file name]`  // This will remove the file or directory 
+
+`rmdir [directory name]`  // This will remove the directory 
+
+`rmdir -r [directory name]`  // This will remove the directory recursively meaning all the sub folders 
+
+`gzip longfile.txt` // This will compress the longfile.txt file to longfile.txt.gz
+
+`gunzip longfile.txt.gz`  // This will decompress the file to longfile.txt again 
+
+`tar -c [-f ARCHIVE] [OPTIONS] [FILE...]`  // Creating an archive with the tar command  
+
+
+The first argument creates an archive called alpha_files.tar. The wildcard option * is used to include all files that begin with test in the archive
+
+`tar -cf alpha_files.tar test* `
+
+
+`tar -czf alpha_files.tar.gz test*`  // This will create a compressed tar file with all the files that begin with test in the archive 
+
+`tar -tf alpha_files.tar`  // This will show whats inside the alpha_files.tar 
+
+`tar -xf alpha_files.tar`   // This will extract the files from alpha_files.tar  
+
+`zip zip omega_files.zip omega*` // This will create a zip file omega_files.zip which will contain any file name starting with omega
+
+`zip -r School.zip School`  // This will create a zip folder for School  
+
+`unzip School.zip`  // This will extract the file from the School folder 
+
+
+
+
+
+
 
 
 
