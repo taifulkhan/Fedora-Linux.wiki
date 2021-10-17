@@ -1,4 +1,4 @@
-``## Red hat Fundamental Commands 
+## Red hat Fundamental Commands 
 
 `usermod [options]`  // Takes argument and change the user account 
 
@@ -178,7 +178,7 @@ read = 4 , write = 2, execute = 1
 Command 					         Task 
 
 `yum list [NAME-PATTERN]`                               List installed and available package name 
-`yum group list `					List installed and avilable groups 
+`yum group list `					List installed and available groups 
 `yum search KEYWORD`				        Search for a package by keyword 
 `yum info PACKAGENAME`				        Show details of a package 
 `yum install PACKAGENAME`			        install package 
@@ -190,43 +190,34 @@ Command 					         Task
 
 
 
-
-
 <table>
   <tr>
-    <th>Company</th>
-    <th>Contact</th>
-    <th>Country</th>
+    <th>Command</th>
+    <th>Task</th>
   </tr>
   <tr>
-    <td>Alfreds Futterkiste</td>
-    <td>Maria Anders</td>
-    <td>Germany</td>
+    <td>`yum list [NAME-PATTERN]`  </td>
+    <td> List installed and available package name</td>
   </tr>
   <tr>
-    <td>Centro comercial Moctezuma</td>
-    <td>Francisco Chang</td>
-    <td>Mexico</td>
+    <td>`yum group list`</td>
+    <td>List installed and available groups</td>
   </tr>
   <tr>
-    <td>Ernst Handel</td>
-    <td>Roland Mendel</td>
-    <td>Austria</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
-    <td>Island Trading</td>
-    <td>Helen Bennett</td>
-    <td>UK</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
-    <td>Laughing Bacchus Winecellars</td>
-    <td>Yoshi Tannamuri</td>
-    <td>Canada</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
-    <td>Magazzini Alimentari Riuniti</td>
-    <td>Giovanni Rovelli</td>
-    <td>Italy</td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
 
