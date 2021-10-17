@@ -119,7 +119,54 @@ There are 9 Types of Linux Commands :
 `cut -d: -f1 /etc/passwd | sort`  //  sort command to provide some order to the output 
 
 
+## Creating Users And Group 
 
+`groupadd -g 1005 research`  // Create a new group with a group id. you have to be a root user to create a group 
+
+`groupmod -n new_Name old_Name`  // This will change the group name 
+
+This will change the  GID of the group group_Name. if you change the GID for a group, then all files that were associated with that group will no longer be associated with that group
+
+`groupmod -g 10003 group_Name` 
+
+`cat /etc/passwd`  // This will show the user authentication information  data
+
+`cat /etc/shadow`  // This will show the password information of the users , you have to be a root user to see the password information of the user 
+
+
+The /etc/login.defs file also contains values that are applied by default to new users you create with the useradd command. 
+This file is usually edited directly by the administrator to alter its values.
+This file contains many comments and blank lines, so to only view lines that are not comments or blank lines (the real configuration settings), then you can use the following grep command:
+
+`grep -Ev '^#|^$' /etc/login.defs`
+
+
+`useradd leon`  // Add a new user. You have to be a root user to create a new user 
+
+`passwd`  // Change the  password of a user 
+
+`useradd -mb /test jane` // This will allow you create a different home directory location for the user 
+
+`useradd -mk /home/leon mitu`  // This will create a new user mitu and the home directory will be copied from the the user leon 
+
+
+This example of the useradd command creates a user with a UID of 1009, a primary group of users, supplementary memberships in the sales and research groups, 
+
+a comment of "Taiful Khan", and an account name of taiful
+
+`useradd -u 1009 -g users -G sales,research -m -c 'Taiful Khan' taiful` 
+
+`chage -M 60 jane`  // the maximum number of days that an individual's password is valid to be 60 days:
+
+`w `  // check who is logged in the current system 
+
+`who`  // check who is logged in the current system 
+
+`usermod`  // modify the user 
+
+`userdel`  // delete a user 
+
+`useradd -D`  // this file defines what the useadd command will do , it can be modified from the location /etc/default/useradd
 
 
 
