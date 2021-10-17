@@ -285,6 +285,51 @@ A symbolic link, also called a soft link, is simply a file that points to anothe
 
 `ln -s target link_name`  // To create a symbolic link, use the -s option with the ln command: 
 
+
+## System and User Security
+
+You can switch to a different user in below ways 
+
+`su ` 
+
+`su -` 
+
+`su -l`
+
+`su --login `
+
+`su - root`
+
+`su - username `
+
+`id`  // This will show user details 
+
+`exit`  // This will logout from the current user 
+
+`sudo command`  // This allows a user to run a command as another user 
+
+`sudo head etc/shadow` //  This will run the head command as root user. the /etc/shadow files contains the passwords 
+
+`grep leon /etc/passwd`  // This is a way to check if a user "leon" exists in the system 
+
+`getent passwd leon`  // This will retrieve account information that is defined locally, in files such as /etc/passwd and /etc/shadow, or on 
+                         a network directory server.
+
+`who`  // displays a list of users who are currently logged into the system
+
+`who -b -r`  // the -b option shows the last time the system started (booted), and the -r option shows the time the system reached the 
+                current run level
+
+`w`  // provides a more detailed list about the users currently on the system
+
+`last`  // reads the entire login history from the /var/log/wtmp file and displays all logins and reboot records by default
+
+
+
+
+
+
+
  
 
 
