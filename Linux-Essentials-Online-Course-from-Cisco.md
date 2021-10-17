@@ -325,6 +325,41 @@ You can switch to a different user in below ways
 `last`  // reads the entire login history from the /var/log/wtmp file and displays all logins and reboot records by default
 
 
+## Basic Scripting 
+
+Save the file as .sh 
+Some of the shell scripting editors are vi, nano, gedit 
+
+
+`sh test.sh`  // This will run the script test .sh 
+
+`bash test.sh`  // This will also run the script test.sh 
+
+`chmod a+x test.sh`  // This will make the file executable for all users and you dont have to use the bash or sh command to run the script 
+
+`./test.sh`  Run the script without using the sh or bash 
+
+
+nano is a simple easy to use text edit to write scripts 
+
+`nano test.sh`  // This will open the test .sh file in nano text edit 
+
+Vi is another text editor used to write shell scripts 
+
+`vi test.sh`  // This will open the file test.sh in the vi text editor 
+
+Some of the useful shortcuts for vi text editor 
+
+
+:x	Will save and close the file.
+:wq	Will write to file and quit.
+:wq!	Will write to a read-only file, if possible, and quit.
+ZZ	Will save and close. Notice that no colon : is used in this case.
+:q!	Exit without saving changes
+:e!	Discard changes and reload file
+:w!	Write to read-only, if possible.
+
+
 
 
 
